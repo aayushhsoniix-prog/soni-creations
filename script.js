@@ -1,5 +1,5 @@
 // Demo-only admin password. Change this before sharing the site.
-let ADMIN_PASSWORD = "ChangeMe123!";
+let ADMIN_PASSWORD = "VENUE";
 const $ = (id) => document.getElementById(id);
 const get = (key, fallback) => { try { return JSON.parse(localStorage.getItem(key)) ?? fallback; } catch { return fallback; } };
 const set = (key, value) => localStorage.setItem(key, JSON.stringify(value));
