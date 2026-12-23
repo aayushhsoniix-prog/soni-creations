@@ -1,107 +1,86 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#0b0b0d">
-  <meta name="description" content="SONI CREATIONS — Reel editing, reel shoots and social media promotions.">
-  <title>SONI CREATIONS | Create. Shoot. Edit.</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SONI CREATIONS — Reel editing, promotion, web development and reel shoots.">
+<title>SONI CREATIONS | Create. Promote. Develop.</title>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <div class="noise"></div>
-  <header class="site-header">
-    <a class="brand" href="#home"><span class="brand-mark">S<span>C</span></span><span>SONI <b>CREATIONS.</b></span></a>
-    <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
-    <nav id="mainNav">
-      <a href="#services">Services</a><a href="#work">Portfolio</a><a href="#pricing">Pricing</a><a href="#book">Book now</a>
-      <button class="nav-admin" id="adminOpen">Admin ↗</button>
-    </nav>
-  </header>
+<header class="nav">
+  <a class="brand" href="#home"><span class="brand-mark">S</span><span>SONI<br><b>CREATIONS</b></span></a>
+  <button class="menu" id="menuBtn" aria-label="Open menu">☰</button>
+  <nav id="navLinks"><a href="#home">Home</a><a href="#services">Services</a><a href="#portfolio">Portfolio</a><a href="#custom">Customisation</a><a href="#faq">FAQ</a><a href="#contact">Contact</a></nav>
+  <a class="btn small" href="#booking">Book Now ↗</a>
+</header>
 
-  <main>
-    <section class="hero section-wrap" id="home">
-      <div class="hero-copy">
-        <div class="eyebrow"><i></i> CREATIVE STUDIO • BOOKINGS OPEN</div>
-        <h1>MAKE YOUR<br>CONTENT <span>UNMISSABLE.</span></h1>
-        <p class="hero-lead">We turn your ideas into scroll-stopping content. From sharp edits to on-location shoots and brand promotions — let's make your next reel count.</p>
-        <div class="hero-actions"><a class="btn btn-red" href="#book">Book a project <span>↗</span></a><a class="text-link" href="#work">Explore our work <span>↓</span></a></div>
-        <div class="hero-stats"><div><strong>03</strong><small>CORE SERVICES</small></div><div><strong>01:01</strong><small>YOUR NEXT BIG IDEA</small></div><div><strong>∞</strong><small>POSSIBILITIES</small></div></div>
-      </div>
-      <div class="hero-art">
-        <div class="art-glow"></div><div class="art-frame frame-back"></div>
-        <div class="art-frame frame-front">
-          <div class="frame-top"><span>SC / VISUAL DEPT.</span><span>REC <i></i></span></div>
-          <div class="play-symbol">▶</div>
-          <div class="frame-bottom"><span>YOUR STORY. OUR CUT.</span><b>4K&nbsp; / &nbsp;24FPS</b></div>
-        </div>
-        <div class="floating-tag tag-one">✦ CREATIVE DIRECTION</div><div class="floating-tag tag-two">EDIT / SHOOT / PROMOTE</div>
-        <div class="vertical-label">SONI CREATIONS — EST. 2026</div>
-      </div>
-    </section>
-
-    <section class="ticker"><div>CREATE WITH PURPOSE <b>✳</b> SHOOT WITH VISION <b>✳</b> EDIT WITH IMPACT <b>✳</b> CREATE WITH PURPOSE <b>✳</b> SHOOT WITH VISION <b>✳</b></div></section>
-
-    <section class="section-wrap section-block" id="services">
-      <div class="section-heading"><div><div class="eyebrow">WHAT WE DO</div><h2>CONTENT THAT<br><span>MOVES PEOPLE.</span></h2></div><p>One studio. Three ways to level up your presence. Pick the service that fits your next idea.</p></div>
-      <div class="service-grid" id="serviceCards"></div>
-    </section>
-
-    <section class="portfolio section-block" id="work">
-      <div class="section-wrap">
-        <div class="section-heading"><div><div class="eyebrow">SELECTED WORK</div><h2>THE <span>SHOWREEL.</span></h2></div><p>A glimpse of the visual style and energy we bring to every project.</p></div>
-        <div class="portfolio-grid" id="portfolioGrid"></div>
-        <p class="portfolio-note">Want your work featured here? Book a project and let's create something worth watching.</p>
-      </div>
-    </section>
-
-    <section class="section-wrap section-block" id="pricing">
-      <div class="section-heading"><div><div class="eyebrow">SIMPLE & TRANSPARENT</div><h2>FIND YOUR <span>FIT.</span></h2></div><p>Starting prices are shown below. Final quotes may vary with duration, location, revisions and project requirements.</p></div>
-      <div class="price-list" id="priceList"></div>
-    </section>
-
-    <section class="booking-section section-block" id="book">
-      <div class="section-wrap booking-layout">
-        <div class="booking-copy"><div class="eyebrow">LET'S MAKE IT HAPPEN</div><h2>YOUR NEXT<br>PROJECT STARTS <span>HERE.</span></h2><p>Tell us a little about what you're planning. We'll review your request and get back to you to confirm the details.</p><div class="booking-aside"><span>01 / SEND YOUR BRIEF</span><span>02 / CONFIRM DETAILS</span><span>03 / CREATE SOMETHING GREAT</span></div></div>
-        <form class="booking-form" id="bookingForm">
-          <div class="form-top"><span>PROJECT REQUEST</span><span>SC — 001</span></div>
-          <div class="form-row"><label>Your name<input name="name" required maxlength="70" placeholder="Name"></label><label>Phone / WhatsApp<input name="phone" required maxlength="20" placeholder="+91"></label></div>
-          <label>Email (optional)<input name="email" type="email" maxlength="100" placeholder="you@example.com"></label>
-          <label>Choose a service<select name="service" id="bookingService" required></select></label>
-          <div class="form-row"><label>Preferred date<input name="date" id="bookingDate" type="date" required></label><label>Preferred time<select name="time" required><option value="">Select time</option><option>10:00 AM – 12:00 PM</option><option>12:00 PM – 2:00 PM</option><option>2:00 PM – 4:00 PM</option><option>4:00 PM – 6:00 PM</option><option>6:00 PM – 8:00 PM</option></select></label></div>
-          <label>Tell us about your project<textarea name="details" rows="4" maxlength="1000" placeholder="Reel type, location, references, deadline..."></textarea></label>
-          <label class="consent"><input type="checkbox" required> <span>I understand this is a booking request, not a confirmed appointment.</span></label>
-          <button class="btn btn-red submit-btn" type="submit">Send booking request <span>↗</span></button>
-          <p class="form-message" id="formMessage" role="status"></p>
-        </form>
-      </div>
-    </section>
-  </main>
-
-  <footer><div class="section-wrap footer-inner"><a class="brand" href="#home"><span class="brand-mark">S<span>C</span></span><span>SONI <b>CREATIONS.</b></span></a><p>MAKE IT. SHOOT IT. MAKE IT MATTER.</p><span>© <span id="year"></span> SONI CREATIONS</span></div></footer>
-
-  <div class="modal" id="adminModal" aria-hidden="true">
-    <div class="modal-backdrop" data-close="true"></div>
-    <div class="admin-panel">
-      <button class="modal-close" id="adminClose" aria-label="Close">×</button>
-      <div id="adminLoginView">
-        <div class="eyebrow">STUDIO ACCESS</div><h2>ADMIN <span>LOGIN.</span></h2>
-        <p class="muted">Sign in to manage local bookings, services and portfolio entries.</p>
-        <form id="loginForm"><label>Admin password<input type="password" id="adminPassword" required placeholder="Enter password"></label><button class="btn btn-red" type="submit">Unlock dashboard ↗</button><p class="form-message" id="loginMessage"></p></form>
-      </div>
-      <div id="dashboardView" hidden>
-        <div class="dashboard-head"><div><div class="eyebrow">STUDIO CONTROL</div><h2>YOUR <span>DASHBOARD.</span></h2></div><button class="btn btn-outline" id="logoutBtn">Log out</button></div>
-        <div class="admin-tabs"><button class="tab active" data-tab="bookings">Bookings</button><button class="tab" data-tab="services">Services & prices</button><button class="tab" data-tab="portfolio">Portfolio</button></div>
-        <div class="tab-content" id="tab-bookings"><div class="admin-toolbar"><h3>Booking requests</h3><button class="btn btn-outline small" id="exportBookings">Export CSV ↓</button></div><div id="adminBookings"></div></div>
-        <div class="tab-content" id="tab-services" hidden><h3>Edit services & starting prices</h3><div id="adminServices"></div><form id="addServiceForm" class="admin-add-form"><input name="name" required placeholder="New service name"><input name="price" type="number" min="0" required placeholder="Price in ₹"><button class="btn btn-red small">Add service</button></form></div>
-        <div class="tab-content" id="tab-portfolio" hidden><h3>Manage portfolio cards</h3><div id="adminPortfolio"></div><form id="addPortfolioForm" class="admin-add-form"><input name="title" required placeholder="Project title"><input name="category" required placeholder="Category"><input name="image" type="url" placeholder="Image URL (optional)"><button class="btn btn-red small">Add card</button></form></div>
-        <p class="admin-warning">Demo storage: changes are saved only in this browser. This dashboard is not protected for public production use.</p>
-      </div>
-    </div>
+<main>
+<section class="hero" id="home">
+  <div class="hero-copy">
+    <p class="eyebrow">TURN YOUR IDEAS INTO REALITY</p>
+    <h1>SONI<br><span>CREATIONS</span></h1>
+    <h3>Edit · Promote · Develop · Create</h3>
+    <p>Creative services for creators, brands and businesses.<br>Built around your vision — not one-size-fits-all packages.</p>
+    <div class="actions"><a class="btn" href="#booking">Book your service ↗</a><a class="btn ghost" href="#services">Explore services</a></div>
   </div>
-  <script src="script.js"></script>
-</body>
-</html>
+  <div class="hero-art"><div class="orbit">SC</div><div class="art-caption">DREAM IT.<br><span>WE CREATE IT.</span></div><div class="art-chip">✦ Professional creative studio</div></div>
+</section>
+
+<section class="section" id="services">
+  <div class="section-head"><p class="eyebrow">WHAT WE OFFER</p><h2>Choose your service</h2><p>Explore a category and tell us what you have in mind.</p></div>
+  <div class="service-grid">
+    <article class="service-card"><div class="service-icon">▶</div><span class="number">01</span><h3>Reel Editing</h3><p>Make every frame count.</p><ul><li>Instagram reels</li><li>Cinematic & travel edits</li><li>Birthday & celebration edits</li><li>Vlogs and gaming edits</li><li>Captions, transitions & effects</li></ul><button class="text-btn choose" data-service="Reel Editing">Choose this service →</button></article>
+    <article class="service-card"><div class="service-icon">◎</div><span class="number">02</span><h3>Promotion</h3><p>Help your brand get noticed.</p><ul><li>Business & product promotion</li><li>Brand awareness creatives</li><li>Social media content</li><li>Campaign creative planning</li><li>Platform-specific promotions</li></ul><button class="text-btn choose" data-service="Promotion">Choose this service →</button></article>
+    <article class="service-card"><div class="service-icon">⌘</div><span class="number">03</span><h3>Web Development</h3><p>Build your online identity.</p><ul><li>Business & portfolio websites</li><li>Landing pages</li><li>Online stores</li><li>School / event websites</li><li>Custom website features</li></ul><button class="text-btn choose" data-service="Web Development">Choose this service →</button></article>
+    <article class="service-card"><div class="service-icon">◉</div><span class="number">04</span><h3>Reel Shooting</h3><p>Capture moments with a story.</p><ul><li>Product shoots</li><li>Business & event shoots</li><li>Birthday / celebration shoots</li><li>Cinematic short videos</li><li>Concept-based shoots</li></ul><button class="text-btn choose" data-service="Reel Shooting">Choose this service →</button></article>
+  </div>
+</section>
+
+<section class="custom section" id="custom">
+  <div><p class="eyebrow">MADE AROUND YOUR IDEA</p><h2>Your vision.<br><span>Our creativity.</span></h2><p>Don't see exactly what you need? Tell us your idea, preferred style, features and budget. We'll review it and prepare a custom quotation.</p><a class="btn" href="#booking">Request customisation ↗</a></div>
+  <div class="custom-points"><div>✦ <b>Custom design & style</b><small>Colours, layouts, mood and references</small></div><div>✦ <b>Flexible project scope</b><small>Choose the deliverables you need</small></div><div>✦ <b>Personalised quotation</b><small>Quote prepared after reviewing requirements</small></div></div>
+</section>
+
+<section class="section" id="portfolio">
+  <div class="section-head"><p class="eyebrow">SELECTED WORK</p><h2>Explore our portfolio</h2><p>Add your real completed work from the admin dashboard.</p></div>
+  <div class="filters" id="filters"><button class="active" data-filter="All">All</button><button data-filter="Reel Editing">Reel Editing</button><button data-filter="Promotion">Promotion</button><button data-filter="Web Development">Web Development</button><button data-filter="Reel Shooting">Reel Shooting</button></div>
+  <div class="portfolio-grid" id="portfolioGrid"><div class="empty">Your projects will appear here. Add your first project in Admin.</div></div>
+</section>
+
+<section class="section faq-section" id="faq">
+  <div class="section-head"><p class="eyebrow">GOOD TO KNOW</p><h2>Frequently asked questions</h2></div>
+  <div class="faq-list">
+    <details><summary>Can I request a fully customised project?</summary><p>Yes. Share your requirements, references and budget through the booking form. We'll review them and respond with a suitable quotation.</p></details>
+    <details><summary>How do I book a service?</summary><p>Choose a service, complete the booking form and submit your request. Your request is not confirmed until we contact you and agree on the details.</p></details>
+    <details><summary>Can I provide my own video clips or images?</summary><p>Yes. You can describe the material you have and arrange to share the files after we discuss your project.</p></details>
+    <details><summary>Can you build a website from scratch?</summary><p>Yes. We can discuss business sites, portfolios, landing pages, online stores and custom website requirements.</p></details>
+    <details><summary>How are prices decided?</summary><p>Pricing depends on the scope, complexity, timeline and deliverables. We'll provide a quotation before work is confirmed.</p></details>
+    <details><summary>Can I request changes or revisions?</summary><p>Revision scope will be discussed and agreed before the project starts.</p></details>
+  </div>
+</section>
+
+<section class="section booking-wrap" id="booking">
+  <div class="section-head"><p class="eyebrow">LET'S WORK TOGETHER</p><h2>Tell us about your project</h2><p>Share the details and we'll get back to you.</p></div>
+  <form id="bookingForm" class="booking-form">
+    <div class="form-row"><label>Your name<input name="name" required placeholder="Enter your name"></label><label>Contact (phone / email)<input name="contact" required placeholder="How can we reach you?"></label></div>
+    <div class="form-row"><label>Service<select name="service" id="serviceSelect" required><option value="">Choose a service</option><option>Reel Editing</option><option>Promotion</option><option>Web Development</option><option>Reel Shooting</option><option>Other / Custom Project</option></select></label><label>Budget range<input name="budget" placeholder="e.g. ₹1,000–₹3,000"></label></div>
+    <label>Project details<textarea name="details" rows="5" required placeholder="Describe your idea, style, platform, features or requirements..."></textarea></label>
+    <label>Reference link (optional)<input name="reference" placeholder="Paste a reference URL if you have one"></label>
+    <button class="btn" type="submit">Submit project request ↗</button><p class="form-note" id="formStatus">Submitting stores this request in this browser. Connect a backend or form service for real online submissions.</p>
+  </form>
+</section>
+
+<section class="contact-band" id="contact"><div><p class="eyebrow">HAVE AN IDEA?</p><h2>Let's create something meaningful.</h2><p>Get in touch to discuss your next project.</p></div><a class="btn" href="#booking">Start a project ↗</a></section>
+</main>
+<footer><a class="brand" href="#home"><span class="brand-mark">S</span><span>SONI<br><b>CREATIONS</b></span></a><p>Creative work, made around your vision.</p><span>© <span id="year"></span> SONI CREATIONS</span></footer>
+
+<button class="admin-fab" id="adminOpen">Admin</button>
+<div class="modal hidden" id="adminModal"><div class="admin-panel"><button class="close" id="adminClose">×</button><div id="adminLogin"><p class="eyebrow">PRIVATE AREA</p><h2>Admin dashboard</h2><label>Admin password<input id="adminPassword" type="password" placeholder="Enter password"></label><button class="btn" id="loginBtn">Sign in</button><p class="form-note">Demo password: <b>ChangeMe123!</b> Change it in script.js before publishing.</p></div>
+<div id="adminApp" class="hidden"><p class="eyebrow">CONTROL CENTRE</p><h2>Dashboard</h2><div class="admin-tabs"><button data-tab="analytics" class="active">Analytics</button><button data-tab="projects">Portfolio</button><button data-tab="requests">Requests</button><button data-tab="settings">Settings</button></div>
+<div id="tab-analytics" class="tab-pane"><div class="stats"><div><b id="visitorCount">0</b><small>Local page visits</small></div><div><b id="viewCount">0</b><small>Page views</small></div><div><b id="requestCount">0</b><small>Requests saved here</small></div></div><p class="form-note">These are local browser counts only. For reliable cross-device visitor analytics, connect a privacy-friendly analytics provider or backend. No visitor identities are collected.</p></div>
+<div id="tab-projects" class="tab-pane hidden"><h3>Add portfolio project</h3><label>Project title<input id="projectTitle" placeholder="e.g. Brand launch reel"></label><label>Category<select id="projectCategory"><option>Reel Editing</option><option>Promotion</option><option>Web Development</option><option>Reel Shooting</option></select></label><label>Preview image URL (optional)<input id="projectImage" placeholder="https://..."></label><label>Project link (optional)<input id="projectLink" placeholder="https://..."></label><label>Short description<textarea id="projectDescription" rows="2"></textarea></label><button class="btn" id="addProject">Add project</button><div id="adminProjects"></div></div>
+<div id="tab-requests" class="tab-pane hidden"><div class="request-actions"><button class="btn small" id="exportRequests">Export CSV</button><button class="btn ghost small" id="clearRequests">Clear requests</button></div><div id="adminRequests"></div></div>
+<div id="tab-settings" class="tab-pane hidden"><h3>Admin settings</h3><label>New demo password<input id="newPassword" type="password" placeholder="New password"></label><button class="btn" id="changePassword">Change password</button><p class="form-note">This demo password is stored in browser JavaScript and is not secure. Do not use sensitive customer information. Use a real authenticated backend before handling real client bookings.</p></div>
+</div></div></div>
+<script src="script.js"></script>
+</body></html>
