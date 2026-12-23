@@ -1,40 +1,24 @@
-# SONI CREATIONS
+# SONI CREATIONS 
 
-A responsive creative-studio website for reel editing, reel shoots and promotions.
+A responsive white-and-blue creative services website.
 
 ## Files
-- `index.html` — page structure and booking form
-- `style.css` — black/red responsive design
-- `script.js` — services, portfolio, booking form and admin dashboard
+- `index.html` — website structure
+- `style.css` — design and responsive styling
+- `script.js` — booking demo, portfolio admin, local dashboard
 
-## Run locally
-1. Download and extract the ZIP.
-2. Open the `soni_creations` folder.
-3. Double-click `index.html` to open it in Chrome.
+## Open locally
+Double-click `index.html` and open it in Chrome.
 
-For a better development workflow, use Visual Studio Code with the Live Server extension.
+## Publish on GitHub Pages
+1. Open your `soni-creations` repository.
+2. Upload the contents of this folder to the repository root (not the ZIP file).
+3. Commit changes.
+4. Open Settings → Pages.
+5. Choose Deploy from a branch → `main` → `/ (root)` → Save.
+6. Wait for the Pages deployment to finish.
 
-## Admin dashboard
-1. Click **Admin** in the website navigation.
-2. Default demo password: `ChangeMe123!`
-3. Change `ADMIN_PASSWORD` at the top of `script.js` before using the demo.
-4. Manage booking statuses, export bookings as CSV, edit prices, add/remove services and manage portfolio cards.
+## Important limitations
+This is a front-end demo. Booking requests, portfolio items and visit counters are saved in the visitor's own browser using localStorage. They do not automatically reach the site owner or sync between devices. For real customer bookings and reliable visitor analytics, connect a secure backend/database and an analytics provider.
 
-## Important limitations before public launch
-This is a front-end starter/demo. It uses browser `localStorage`:
-- A booking is stored only in the browser/device where the customer submitted it.
-- The admin dashboard can only see bookings stored in that same browser profile.
-- Services and portfolio edits are also local to that browser.
-- The password is visible in the JavaScript source and is NOT secure authentication.
-
-For real customers and cross-device admin access, connect a backend/database (for example Firebase or Supabase), add server-side admin authentication, and configure email/WhatsApp notifications. Do not collect real customer details using this demo until that backend is set up.
-
-## Publish with GitHub Pages
-1. Create a GitHub repository, e.g. `soni-creations`.
-2. Upload `index.html`, `style.css`, `script.js`, and `README.md` to the repository root.
-3. In the repository, open **Settings → Pages**.
-4. Under Build and deployment, choose **Deploy from a branch**.
-5. Select branch `main` and folder `/ (root)`, then Save.
-6. Wait for GitHub Pages to publish the site. Your site URL will appear in the Pages settings.
-
-You can edit service prices from the demo admin panel, or change the starter prices in `script.js`.
+The demo admin password is `ChangeMe123!`. It is visible in `script.js` and is NOT secure. Do not use this demo password for sensitive information or treat the local dashboard as secure authentication. Replace it with real server-side authentication before using the site commercially.
