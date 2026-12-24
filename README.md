@@ -1,24 +1,15 @@
-# SONI CREATIONS V2
-
-A responsive white-and-blue creative services website.
+# SONI CREATIONS — Website
 
 ## Files
-- `index.html` — website structure
-- `style.css` — design and responsive styling
-- `script.js` — booking demo, portfolio admin, local dashboard
+- `index.html` — website content and layout
+- `style.css` — white and blue responsive design
+- `script.js` — portfolio, navigation and demo admin dashboard
 
-## Open locally
-Double-click `index.html` and open it in Chrome.
+## Publish with GitHub Pages
+Upload all three files to the root of your existing `soni-creations` repository and commit the changes. Keep GitHub Pages set to `main` branch and `/ (root)`.
 
-## Publish on GitHub Pages
-1. Open your `soni-creations` repository.
-2. Upload the contents of this folder to the repository root (not the ZIP file).
-3. Commit changes.
-4. Open Settings → Pages.
-5. Choose Deploy from a branch → `main` → `/ (root)` → Save.
-6. Wait for the Pages deployment to finish.
+## Instagram contact
+All Book Now, service, customisation and contact actions open `https://ig.me/m/aayushsoniix`. Visitors send their project details manually in Instagram. The website does not automatically send Instagram messages.
 
 ## Important limitations
-This is a front-end demo. Booking requests, portfolio items and visit counters are saved in the visitor's own browser using localStorage. They do not automatically reach the site owner or sync between devices. For real customer bookings and reliable visitor analytics, connect a secure backend/database and an analytics provider.
-
-The demo admin password is `!`. It is visible in `script.js` and is NOT secure. Do not use this demo password for sensitive information or treat the local dashboard as secure authentication. Replace it with real server-side authentication before using the site commercially.
+The demo admin password is in `script.js` and is not secure. Portfolio edits and visit counts are stored locally in each browser. This static GitHub Pages site does not have a shared database or real site-wide analytics.
