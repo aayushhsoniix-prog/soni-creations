@@ -41,22 +41,9 @@ $("#bookingForm").addEventListener("submit", e => {
 
   $("#requestCount").textContent = requests.length;
 
-  const message =
-    "Hello SONI CREATIONS! 💙 I want to book a service.\n\n" +
-    Object.entries(data)
-      .filter(([key]) => key !== "created")
-      .map(([key, value]) => `${key}: ${value}`)
-      .join("\n");
+  $("#formStatus").textContent = "Redirecting to Instagram...";
 
-  navigator.clipboard.writeText(message).catch(() => {});
-
-  window.open("https://ig.me/m/aayushsoniix", "_blank");
-
-  $("#formStatus").textContent =
-    "Booking details copied! Paste them in our Instagram DM.";
-
-  e.target.reset();
-});
+  window.location.href = "https://ig.me/m/aayushsoniix";
 });
 $("adminOpen").onclick=()=>{$("adminModal").classList.remove("hidden");};
 $("adminClose").onclick=()=>{$("adminModal").classList.add("hidden");};
