@@ -27,11 +27,36 @@ function escapeAttr(s=""){return escapeHtml(s);}
 renderProjects();
 document.querySelectorAll("#filters button").forEach(b=>b.addEventListener("click",()=>{document.querySelectorAll("#filters button").forEach(x=>x.classList.remove("active"));b.classList.add("active");renderProjects(b.dataset.filter);}));
 
-$("bookingForm").addEventListener("submit",e=>{
- e.preventDefault(); const data=Object.fromEntries(new FormData(e.target).entries());
- data.created=new Date().toISOString(); requests.push(data); set("sc_requests",requests);
- $("requestCount").textContent=requests.length; $("formStatus").textContent="Request saved in this browser. For real online submissions, connect a backend or form service.";
- e.target.reset();
+$("#bookingForm").addEventListener("submit", e => {
+  e.preventDefault();
+
+  const data = Object.fromEntries(
+    new FormData(e.target).entries()
+  );
+
+  data.created = new Date().toISOString();
+
+  requests.push(data);
+  set("sc_requests", requests);
+
+  $("#requestCount").textContent = requests.length;
+
+  const message =
+    "Hello SONI CREATIONS! 💙 I want to book a service.\n\n" +
+    Object.entries(data)
+      .filter(([key]) => key !== "created")
+      .map(([key, value]) => `${key}: ${value}`)
+      .join("\n");
+
+  navigator.clipboard.writeText(message).catch(() => {});
+
+  window.open("https://ig.me/m/aayushsoniix", "_blank");
+
+  $("#formStatus").textContent =
+    "Booking details copied! Paste them in our Instagram DM.";
+
+  e.target.reset();
+});
 });
 $("adminOpen").onclick=()=>{$("adminModal").classList.remove("hidden");};
 $("adminClose").onclick=()=>{$("adminModal").classList.add("hidden");};
